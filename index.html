@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathap | Portfolio</title>
+  <style>
+    /* Reset some defaults */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    #home {
+      text-align: center;
+      padding: 120px 20px;
+      background: #00adb5;
+      color: white;
+    }
+
+    #home h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    #about, #skills, #projects, #resume, #contact {
+      background: white;
+      margin: 20px 0;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #00adb5;
+      margin-bottom: 20px;
+    }
+
+    #skills h3 {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      color: #007a80;
+    }
+
+    #skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    #skills li {
+      background: #00adb5;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+
+    .project {
+      margin-bottom: 20px;
+    }
+
+    .project h3 {
+      color: #00adb5;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 5px;
+      color: #007a80;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .project a:hover {
+      text-decoration: underline;
+    }
+
+    #resume a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #00adb5;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    #resume a:hover {
+      background: #007a80;
+    }
+
+    iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    #contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    #contact input, #contact textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    #contact button {
+      padding: 10px;
+      border: none;
+      background: #00adb5;
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #contact button:hover {
+      background: #007a80;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Prathap's Portfolio</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home">
+    <h2>Hello, I'm Prathap</h2>
+    <p>Aspiring Web Developer | Designer | Programmer</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      My name is <strong>Prathap</strong>. I am passionate about web development, with a strong interest in
+      creating user-friendly and interactive websites. I love problem-solving, learning new technologies, 
+      and working on real-world projects.
+    </p>
+    <p><b>Education:</b> Bachelor of Computer Science (or your degree here)</p>
+    <p><b>Career Goal:</b> To become a full-stack developer and build innovative solutions that impact people’s lives.</p>
+    <p><b>Interests:</b> Coding, UI/UX design, open-source projects, and tech communities.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <h3>Frontend</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+    </ul>
+    <h3>Backend</h3>
+    <ul>
+      <li>Python</li>
+      <li>Node.js</li>
+      <li>Express.js</li>
+      <li>SQL & MongoDB</li>
+    </ul>
+    <h3>Tools</h3>
+    <ul>
+      <li>Git & GitHub</li>
+      <li>VS Code</li>
+      <li>Figma</li>
+      <li>Postman</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>A responsive portfolio built with HTML, CSS, and JavaScript to showcase my work and skills.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>To-Do App</h3>
+      <p>A simple task management app with local storage support.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>E-commerce Website (Demo)</h3>
+      <p>An online shopping website prototype with product listings, cart system, and checkout flow.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>You can view or download my resume below:</p>
+    <a href="resume.pdf" target="_blank">📄 Download Resume</a>
+    <!-- Embedded Resume Preview -->
+    <iframe src="resume.pdf"></iframe>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: prathap@example.com</p>
+    <p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/prathap</a></p>
+    <p>GitHub: <a href="#" target="_blank">github.com/prathap</a></p>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Prathap | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
